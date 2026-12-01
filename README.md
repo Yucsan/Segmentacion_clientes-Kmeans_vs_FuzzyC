@@ -1,5 +1,7 @@
 # 🛍️ Segmentación de clientes: KMeans vs Fuzzy C-Means
 
+[English version](README.en.md)
+
 Comparación de agrupamiento duro y difuso sobre el dataset *Mall Customers* (200 clientes): género, edad, ingresos anuales y *spending score*.
 
 ## Proceso
